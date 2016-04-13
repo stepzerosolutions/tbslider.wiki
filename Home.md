@@ -11,6 +11,7 @@ Magento 2 Bootstrap Slider is a Twitter Bootstrap Carousel Slider for Magento 2.
 2. Create a folder at app/code/Stepzerosolutions/Base
 3. Run <code>wget https://github.com/stepzerosolutions/tbslider/archive/latest.tar.gz </code>
 4. Unzip content <code>tar zxf latest.tar.gz</code>
-5. Move all the files to Base directory using <code>mv *</code>
+5. Rename tbslider-latest to Tbslider
+6. Run <code>bin/magento setup:upgrade</code>
 
 
