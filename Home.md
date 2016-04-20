@@ -15,3 +15,11 @@ Magento 2 Bootstrap Slider is a Twitter Bootstrap Carousel Slider for Magento 2.
 6. Run <code>bin/magento setup:upgrade</code>
 
 
+### Slider Setup
+1. Login to Magento Backend
+2. Go to Stores -> Configuration -> Stepzero Solutions -> Bootstrap Slider
+3. Select Yes in slider Enabled filed
+4. Save the Configurations
+
+
+
