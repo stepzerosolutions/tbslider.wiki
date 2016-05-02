@@ -17,9 +17,10 @@ https://github.com/stepzerosolutions/tbslider/blob/Development/Model/Templates/F
 
 After the template development you need to assign the new template in helper/data.php
 <code>
-	public function getSliderTypeName(){
-		return array( '0' => __('Full Width'), '1' => __('Slider Type 1'), '2' => __('Slider Type 2') );
-	}
+public function getSliderTypeName()
+{
+return array( '0' => __('Full Width'), '1' => __('Slider Type 1'), '2' => __('Slider Type 2') );
+}
 </code>
 
 
